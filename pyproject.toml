@@ -1,0 +1,35 @@
+[project]
+name = "structure-tax-quantization"
+version = "0.1.0"
+requires-python = ">=3.12,<3.13"
+
+dependencies = [
+    "torch==2.15.0",
+    "transformers==5.23.0",
+    "datasets==5.2.0",
+    "accelerate==1.16.0",
+    "gptqmodel==7.12.0",
+    "safetensors==0.8.0",
+    "numpy==2.5.5",
+    "pandas==3.1.1",
+    "sentencepiece==0.2.3",
+    "optimum==2.3.0",
+    "scipy",
+    "matplotlib",
+    "protobuf",
+    "ninja",
+    "packaging",
+    "setuptools",
+    "wheel",
+    "ipykernel",
+    "pytest",
+    "tokenicer==0.0.21",
+]
+
+[tool.uv]
+package = false
+no-build-isolation-package = ["gptqmodel"]
+environments = ["sys_platform == 'linux' and platform_machine == 'x86_64'"]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]

@@ -1,0 +1,14 @@
+backup/
+checkpoints/
+test_results/
+analysis_check/
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+.venv-analysis/
+.ipynb_checkpoints/
+.pytest_cache/
+.cache/
+.env
+*.zip
